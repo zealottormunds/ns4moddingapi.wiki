@@ -12,3 +12,5 @@ The modding console lets you use some game functions to improve your mods. This 
 * **GetRyo:** Shows you the ryo you have in the game
 * **StartLoad:** Shows the loading icon in the game screen
 * **EndLoad:** Hides the loading icon in the game screen
+
+More commands are being added in each version of the Modding API.
