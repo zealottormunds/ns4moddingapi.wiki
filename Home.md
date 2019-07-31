@@ -1,1 +1,15 @@
-Choose a page to begin.
+**Quick start:**
+
+[Creating a simple mod](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B0%5D-Intro:-Creating-a-simple-mod)
+
+[Modding console usage](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B0%5D-Intro:-Modding-Console-Usage)
+
+[Replacing messages](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B1%5D-Making-mods:-Replace-game-messages)
+
+[Adding custom message IDs](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B1B%5D-Making-Mods:-Adding-game-messages)
+
+[Introduction to patches](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Making-mods:-Introduction-to-patches)
+
+[Creating a simple patch file](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Making-mods:-Patching-with-file)
+
+[Creating patch with script](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Making-mods:-Patching-with-script)
