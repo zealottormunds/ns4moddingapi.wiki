@@ -8,6 +8,7 @@ There is four bytes in the executable that we need to patch to edit the characte
 * 8505BF (Second spot, DA 00)
 
 If you want to look at their content, open your NSUNS4.exe file in HxD, then press CTRL+E and paste the first spot in the upper box.
+
 ![](https://i.imgur.com/0Png7M1.png)
 
 ![](https://i.imgur.com/UQxVije.png)
