@@ -1,5 +1,7 @@
 # Enabling the console:
-To enable the console, edit the config.ini file located in /moddingapi/ and change EnableConsole=0 to EnableConsole=1.
+To enable the console, edit the config.ini file located in /moddingapi/ and change EnableConsole = 0 to EnableConsole = 1.
+
+![](https://i.imgur.com/dTMAaLi.png)
 
 # Console commands:
 The modding console lets you use some game functions to improve your mods. This is a list with all the available console commands that you can use, along with a brief description of all of them.
