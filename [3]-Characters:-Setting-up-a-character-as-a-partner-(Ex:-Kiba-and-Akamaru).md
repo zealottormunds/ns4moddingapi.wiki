@@ -10,7 +10,7 @@ The following characters are the base partners on the game:
 * 1krs
 * 2scx
 
-If the character you want to use as a partner is any of those, you can simply add them as a companion in your DuelPlayerParam file. However, if the character you want to use is none of those, then you have to add partner settings to it before using it. This can be done with a simple file in your mod's folder, named `partnerSlotParam.xfbin`.
+If the character you want to use as a partner is any of those, you can simply add them as a companion in your DuelPlayerParam file. However, if the character you want to use is none of those, then you have to add partner settings to it before using it. This can be done with a simple file in your mod's folder, named `partnerSlotParam.xfbin`, which we will learn in the following tutorial.
 
 # How to create a partnerSlotParam file
 The steps to create this file are pretty simple.
