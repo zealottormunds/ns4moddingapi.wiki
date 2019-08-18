@@ -2,7 +2,6 @@
 Some characters from the game have special hardcoded conditions attached to them, and they are scripted in the executable. Some examples of this are:
 
 * Guy can do a chakra dash in the middle of a ninja dash
-* Mecha Naruto's grab
 * Boss characters don't have ultimate jutsus
 * Some characters use a special condition to participate in group battles
 * Danzo uses a special condition for his insta-kill/insta-death when awakened
