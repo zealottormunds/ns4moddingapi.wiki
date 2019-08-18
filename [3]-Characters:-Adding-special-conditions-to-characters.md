@@ -1,0 +1,102 @@
+# What's a **special condition**?
+Some characters from the game have special hardcoded conditions attached to them, and they are scripted in the executable. Some examples of this are:
+
+* Guy can do a chakra dash in the middle of a ninja dash
+* Mecha Naruto's grab
+* Boss characters don't have ultimate jutsus
+* Some characters use a special condition to participate in group battles
+* Danzo uses a special condition for his insta-kill/insta-death when awakened
+
+You can add conditions like these to your characters.
+
+# How to add special conditions?
+You need to create a file named `specialCondParam.xfbin` in your mod's folder. Inside this file, you need to add all the special conditions that you want your characters to have.
+
+The file follows this structure:
+![](https://i.imgur.com/N7FKQuC.png)
+1. Each entry has 0x20 bytes
+2. The first 0x16 bytes are the condition your character will use (see below for a list of conditions)
+3. The next bytes are the characode of the character (Example: 01 for 2nrt, 03 for 2ssk, etc)
+4. Repeat this for each entry you want to add
+
+# List of conditions
+These are all the available conditions you can use:
+* COND_2NRT
+* COND_2SIK
+* COND_2HDN
+* COND_2KKS
+* COND_2CYB
+* COND_2SCO
+* COND_2DDR
+* COND_3HNZ
+* COND_3TOB
+* COND_3TYO
+* COND_3MDR_2
+* COND_3KBT
+* COND_2KNK
+* COND_2JRY
+* COND_ALL_GAARA
+* COND_2ORC
+* COND_5KGY
+* COND_2FOU
+* COND_2DNZ: Used by Danzo's special awakening movement of insta-kill
+* COND_3GUY: Allows your character to perform a chakra dash in the middle of a ninja dash
+* COND_2KBT
+* COND_2MDR
+* COND_JKKS
+* COND_2KIB
+* COND_2KNN
+* COND_2SGT
+* COND_4MKG
+* COND_ALL_NARUTO
+* COND_2NRX
+* COND_3SSK
+* COND_5TYY
+* COND_5MDR
+* COND_5KDM
+* COND_BMDR
+* COND_1KNK
+* COND_2YMT
+* COND_3MDR
+* COND_5SKN
+* COND_5JRB
+* COND_7BRX
+* COND_7SKD: Disables the character's UJ (in-game and in the UI)
+* COND_7YRI: Disables the character's UJ (in-game and in the UI)
+* COND_7NRN
+* COND_7SSX
+* COND_7MMS: Disables the character's UJ (in-game and in the UI)
+* COND_7KIN: Disables the character's UJ (in-game and in the UI)
+* COND_7MTK
+* COND_BKRL
+* COND_BSSN
+* COND_BOBT
+* COND_BKRS
+* COND_B3HS
+* COND_BGKT
+* COND_BAOD
+* COND_BKTY
+* COND_1JBR
+* COND_2JBR
+* COND_3JBR
+* COND_4JBR
+* COND_5JBR
+* COND_6JBR
+* COND_BJYD
+* COND_GFSA
+* COND_BKKX
+* COND_B5OB
+* COND_B4NR
+* COND_B2NR
+* COND_ALL_GROUP: Allows a character to be used in group battles
+* COND_BGRG
+* COND_GZTU
+* COND_BRSK
+* COND_BKMS
+* COND_BKSR
+* COND_BOBK
+* COND_BNRX
+* COND_BSSX
+* COND_BISS: Disables the character's UJ (in-game and in the UI)
+* COND_BMNK: Disables the character's UJ (in-game and in the UI)
+* COND_7MNV: Disables the character's UJ (in-game and in the UI)
