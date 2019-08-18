@@ -4,16 +4,16 @@
 [Modding console usage](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B0%5D-Intro:-Modding-Console-Usage)
 
 # Message Modding
-[Replacing messages](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B1%5D-Making-mods:-Replace-game-messages)
+[Replacing messages](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B1%5D-Messages:-Replace-game-messages)
 
-[Adding custom message IDs](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B1B%5D-Making-Mods:-Adding-game-messages)
+[Adding custom message IDs](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B1B%5D-Messages:-Adding-game-messages)
 
 # Patches
-[Introduction to patches](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Making-mods:-Introduction-to-patches)
+[Introduction to patches](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Patches:-Introduction-to-patches)
 
-[Creating a simple patch file](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Making-mods:-Patching-with-file)
+[Creating a simple patch file](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2B%5D-Patches:-Patching-with-file)
 
-[Creating patch with script](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Making-mods:-Patching-with-script)
+[Creating patch with script](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2C%5D-Patches:-Patching-with-script)
 
 # Character Modding
 [Adding special conditions to characters](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B3%5D-Characters:-Adding-special-conditions-to-characters)
