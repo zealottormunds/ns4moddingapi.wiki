@@ -16,4 +16,6 @@
 [Creating patch with script](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B2%5D-Making-mods:-Patching-with-script)
 
 # Character Modding
+[Adding special conditions to characters](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B3%5D-Characters:-Adding-special-conditions-to-characters)
+
 [Adding partners to a character (Example: Kiba and Akamaru)](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B3%5D-Characters:-Setting-up-a-character-as-a-partner-(Ex:-Kiba-and-Akamaru))
