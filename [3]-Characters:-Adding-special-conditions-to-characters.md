@@ -18,6 +18,8 @@ The file follows this structure:
 3. The next bytes are the characode of the character (Example: 01 for 2nrt, 03 for 2ssk, etc)
 4. Repeat this for each entry you want to add
 
+**Note:** Characters can only have 1 special condition. If you have more than one for the same character, the game will only use the first one. This also applies if you're adding conditions to the same character but in different mods. It's highly recommended to edit the conditions in "base_game", and add all your new conditions below "COND_CMN".
+
 # List of conditions
 These are all the available conditions you can use:
 * COND_CMN
