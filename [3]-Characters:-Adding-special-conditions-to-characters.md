@@ -20,7 +20,7 @@ The file follows this structure:
 
 # List of conditions
 These are all the available conditions you can use:
-* COND_2NRT
+* COND_CMN
 * COND_2SIK
 * COND_2HDN
 * COND_2KKS
@@ -82,12 +82,12 @@ These are all the available conditions you can use:
 * COND_5JBR
 * COND_6JBR
 * COND_BJYD
-* COND_GFSA
-* COND_BKKX
+* COND_GFSA: Allows characters to be used in group battles
+* COND_BKKX: Allows characters to be used in group battles
 * COND_B5OB
 * COND_B4NR
 * COND_B2NR
-* COND_ALL_GROUP: Allows a character to be used in group battles
+* COND_JBR
 * COND_BGRG
 * COND_GZTU
 * COND_BRSK
