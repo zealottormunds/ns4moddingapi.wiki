@@ -22,7 +22,7 @@ The file follows this structure:
 
 # List of conditions
 These are all the available conditions you can use:
-* COND_CMN
+* COND_1CMN: Normal characters use this one by default
 * COND_2SIK
 * COND_2HDN
 * COND_2KKS
@@ -41,7 +41,7 @@ These are all the available conditions you can use:
 * COND_5KGY
 * COND_2FOU
 * COND_2DNZ: Used by Danzo's special awakening movement of insta-kill
-* COND_3GUY: Allows your character to perform a chakra dash in the middle of a ninja dash
+* COND_3GUY: Allows the character to perform a chakra dash in the middle of a ninja dash
 * COND_2KBT
 * COND_2MDR
 * COND_JKKS
@@ -61,13 +61,13 @@ These are all the available conditions you can use:
 * COND_3MDR
 * COND_5SKN
 * COND_5JRB
-* COND_7BRX
-* COND_7SKD: Disables the character's UJ (in-game and in the UI)
-* COND_7YRI: Disables the character's UJ (in-game and in the UI)
+* COND_7BRX: Normal storm gauge and jutsu. No UJ.
+* COND_7SKD: Normal storm gauge, but using jutsu makes the character do a back chakra dash. No UJ.
+* COND_7YRI: Normal storm gauge, but using jutsu makes the character do a back chakra dash. No UJ.
 * COND_7NRN
 * COND_7SSX
-* COND_7MMS: Disables the character's UJ (in-game and in the UI)
-* COND_7KIN: Disables the character's UJ (in-game and in the UI)
+* COND_7MMS: No storm gauge. No UJ.
+* COND_7KIN: No storm gauge. No UJ.
 * COND_7MTK
 * COND_BKRL
 * COND_BSSN
@@ -84,12 +84,12 @@ These are all the available conditions you can use:
 * COND_5JBR
 * COND_6JBR
 * COND_BJYD
-* COND_GFSA: Allows characters to be used in group battles
-* COND_BKKX: Allows characters to be used in group battles
-* COND_B5OB
-* COND_B4NR
-* COND_B2NR
-* COND_JBR
+* COND_GFSA: Allows the character to be used in group battles
+* COND_BKKX: Allows the character to be used in group battles
+* COND_B5OB: Allows the character to be used in group battles
+* COND_B4NR: Allows the character to be used in group battles
+* COND_B2NR: Allows the character to be used in group battles
+* COND_XJBR
 * COND_BGRG
 * COND_GZTU
 * COND_BRSK
@@ -98,6 +98,6 @@ These are all the available conditions you can use:
 * COND_BOBK
 * COND_BNRX
 * COND_BSSX
-* COND_BISS: Disables the character's UJ (in-game and in the UI)
-* COND_BMNK: Disables the character's UJ (in-game and in the UI)
-* COND_7MNV: Disables the character's UJ (in-game and in the UI)
+* COND_BISS: No storm gauge. No UJ.
+* COND_BMNK: No storm gauge. No UJ.
+* COND_7MNV: No storm gauge. No UJ.
