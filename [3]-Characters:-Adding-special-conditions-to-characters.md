@@ -62,8 +62,8 @@ These are all the available conditions you can use:
 * COND_5SKN
 * COND_5JRB
 * COND_7BRX: Normal storm gauge and jutsu. No UJ.
-* COND_7SKD: Normal storm gauge. Using jutsu makes the character do a back chakra dash. No UJ.
-* COND_7YRI: Normal storm gauge. Using jutsu makes the character do a back chakra dash. No UJ.
+* COND_7SKD: Normal storm gauge. No UJ. Using jutsu makes the character do a back chakra dash.
+* COND_7YRI: Normal storm gauge. No UJ. Using jutsu makes the character do a back chakra dash.
 * COND_7NRN
 * COND_7SSX
 * COND_7MMS: No storm gauge. No UJ.
