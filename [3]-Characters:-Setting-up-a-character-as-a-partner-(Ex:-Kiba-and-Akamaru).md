@@ -9,6 +9,7 @@ The following characters are the base partners on the game:
 * 1akm
 * 1krs
 * 2scx
+* 8aem
 
 If the character you want to use as a partner is any of those, you can simply add them as a companion in your DuelPlayerParam file. However, if the character you want to use is none of those, then you have to add partner settings to it before using it. This can be done with a simple file in your mod's folder, named `partnerSlotParam.xfbin`, which we will learn in the following tutorial.
 
@@ -24,6 +25,7 @@ The steps to create this file are pretty simple.
 * PARTNER_TYPE_1AKM _(Useful for normal companions)_
 * PARTNER_TYPE_1KRS _(Useful for puppets)_
 * PARTNER_TYPE_2SCX _(Useful for puppets)_
+* PARTNER_TYPE_8AEM _(Useful for normal companions)_
 4. After the partner type, write 6 empty bytes (00 in HEX)
 5. Write the characode number of your character (Example: 2nrt is 01, 2nrx is 02, etcetera)
 6. Write 00 until your entry is 0x20 bytes long.
