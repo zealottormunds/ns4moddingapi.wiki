@@ -36,7 +36,8 @@ These are all the available conditions you can use:
 * COND_3KBT
 * COND_2KNK
 * COND_2JRY
-* COND_ALL_GAARA
+* COND_3GAR
+* COND_2GAV
 * COND_2ORC
 * COND_5KGY
 * COND_2FOU
@@ -49,7 +50,9 @@ These are all the available conditions you can use:
 * COND_2KNN
 * COND_2SGT
 * COND_4MKG
-* COND_ALL_NARUTO
+* COND_2NRT
+* COND_2NRG
+* COND_3NRT
 * COND_2NRX
 * COND_3SSK
 * COND_5TYY
@@ -68,7 +71,13 @@ These are all the available conditions you can use:
 * COND_7SSX
 * COND_7MMS: No storm gauge. No UJ.
 * COND_7KIN: No storm gauge. No UJ.
+* COND_7GAR
 * COND_7MTK
+* COND_8MMS
+* COND_8KIN
+* COND_8KNK
+* COND_8SIK
+* COND_8TYO
 * COND_BKRL
 * COND_BSSN
 * COND_BOBT
@@ -89,7 +98,11 @@ These are all the available conditions you can use:
 * COND_B5OB: Allows the character to be used in group battles
 * COND_B4NR: Allows the character to be used in group battles
 * COND_B2NR: Allows the character to be used in group battles
-* COND_XJBR
+* COND_BJB1
+* COND_BJB2
+* COND_BJB3
+* COND_BJB4
+* COND_GFSA
 * COND_BGRG
 * COND_GZTU
 * COND_BRSK
@@ -100,4 +113,4 @@ These are all the available conditions you can use:
 * COND_BSSX
 * COND_BISS: No storm gauge. No UJ.
 * COND_BMNK: No storm gauge. No UJ.
-* COND_7MNV: No storm gauge. No UJ.
+* COND_7MMV: No storm gauge. No UJ.
