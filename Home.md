@@ -1,3 +1,6 @@
+# Ready-to-use mods:
+[Road to Boruto Unlocker]
+
 # Basic API tutorials
 [Creating a simple mod](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B0%5D-Intro:-Creating-a-simple-mod)
 
