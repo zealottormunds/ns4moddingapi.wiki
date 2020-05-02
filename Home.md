@@ -1,5 +1,5 @@
 # Ready-to-use mods:
-[Road to Boruto Unlocker](https://zealottormunds.github.com/mods/Road-to-Boruto-Content-Enabler.rar)
+[Road to Boruto Unlocker](https://zealottormunds.github.io/mods/Road_to_Boruto_Content_Enabler.rar)
 
 # Basic API tutorials
 [Creating a simple mod](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B0%5D-Intro:-Creating-a-simple-mod)
