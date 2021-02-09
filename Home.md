@@ -33,3 +33,7 @@
 
 ### General Modding
 [Loading .cpk files]()
+
+### Plugins
+[Create a plugin]()
+[Basic plugin documentation]()
