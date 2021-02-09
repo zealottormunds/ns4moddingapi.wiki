@@ -32,7 +32,7 @@
 [Adding partners to a character](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B3%5D-Characters:-Setting-up-a-character-as-a-partner-(Ex:-Kiba-and-Akamaru))
 
 ### General Modding
-[Loading .cpk files]()
+[Loading .cpk files](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B4%5D-Loading-.cpk-files)
 
 ### Plugins
 [Create a plugin]()
