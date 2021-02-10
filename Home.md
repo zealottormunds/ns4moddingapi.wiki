@@ -35,6 +35,6 @@
 [Loading .cpk files](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B4%5D-Loading-.cpk-files)
 
 ### Plugins
-[Create a plugin]()
+[Create a plugin](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B5%5D-Create-a-plugin)
 
 [Basic plugin documentation]()
