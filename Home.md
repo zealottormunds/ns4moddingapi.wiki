@@ -37,4 +37,4 @@
 ### Plugins
 [Create a plugin](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B5%5D-Create-a-plugin)
 
-[Basic plugin documentation]()
+[Basic plugin documentation](https://github.com/zealottormunds/ns4moddingapi/wiki/%5B5A%5D-Basic-plugin-documentation)
