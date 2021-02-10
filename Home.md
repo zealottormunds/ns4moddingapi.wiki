@@ -2,6 +2,7 @@
 ![](https://i.imgur.com/402CUy7.png)
 ![](https://imgur.com/sG7zx9F.png)
 ### Plugins:
+* [**Moveset++ by Zealot Tormunds**]()
 * [**Skill Slot Expander by Zealot Tormunds**]()
 ### Mods:
 * [**Road to Boruto Unlocker**](https://zealottormunds.github.io/mods/Road_to_Boruto_Content_Enabler.rar)
