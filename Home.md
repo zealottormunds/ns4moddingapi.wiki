@@ -5,6 +5,7 @@
 * [**Moveset++ by Zealot Tormunds**](https://zealottormunds.github.io/plugins/Moveset%20Plus%20(v1.0).rar)
 * [**Skill Slot Expander by Zealot Tormunds**](https://zealottormunds.github.io/plugins/Skill%20Slot%20Expander%20(v1.0).rar)
 ### Mods:
+* [**Two-Player Story Mode**](https://zealottormunds.github.io/plugins/Two-Player%20Story%20Mode%20(v1.0).rar)
 * [**Road to Boruto Unlocker**](https://zealottormunds.github.io/mods/Road_to_Boruto_Content_Enabler.rar)
 * [**Show Mouse Cursor**](https://zealottormunds.github.io/plugins/Show%20Cursor%20(v1.0).rar)
 
