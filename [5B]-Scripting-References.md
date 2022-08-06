@@ -1,2 +1,2 @@
-### Coding utilities
+### Scripting References
 The framework contains a set of functions from the game that you can use in your code. Most of these functions are included in the "Utilities.h" header file, each with their own class, but there are some specific functions that contain their own separate header file. You can find the documentation for classes below, each with their member functions.
