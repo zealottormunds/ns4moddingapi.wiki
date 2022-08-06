@@ -19,4 +19,4 @@ The plugin by default has a few functions to get you started. Below, you can see
 
 * **void OnGUI:** Any kind of UI calls with ImGUI go here. 
 
-* **ParseApiFiles:** This function can be used to process any kind of files inside the mods folder. If you were to make a plugin that reads a file with a certain extension or name and does something depending on its content, this is the proper function to use.
+* **void ParseApiFiles:** This function can be used to process any kind of files inside the mods folder. If you were to make a plugin that reads a file with a certain extension or name and does something depending on its content, this is the proper function to use.
